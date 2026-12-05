@@ -1,7 +1,5 @@
 numpy
 pandas
-osmnx
-folium
-scikit-learn
+networkx
 streamlit
 requests
